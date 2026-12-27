@@ -47,10 +47,10 @@
 
 | Utility | Version | Focus | Standout Feature |
 | :--- | :---: | :--- | :--- |
-| **ADHinfo** | Hardware Monitor | Real-time CPU/GPU/RAM telemetry + horizontal Overlay bar |
-| **ADHdisk** | Storage Health & Speed | S.M.A.R.T. monitoring + Classic Matrix benchmark (`fio` / Python) |
-| **ADHcleaner** | Cleanup & Uninstall | Multi-manager uninstall with Polkit batching & package protection |
-| **ADHplayer** | Media Player | `mpv` / `libVLC` / `QtMultimedia` backends, custom subtitles, 6 languages |
+| **ADHinfo** | `v5.2` | Hardware Monitor | Real-time CPU/GPU/RAM telemetry + horizontal Overlay bar |
+| **ADHdisk** | `v1.3.0` | Storage Health & Speed | S.M.A.R.T. monitoring + Classic Matrix benchmark (`fio` / Python) |
+| **ADHcleaner** | `v1.0.2` | Cleanup & Uninstall | Multi-manager uninstall with Polkit batching & package protection |
+| **ADHplayer** | `v1.4` | Media Player | `mpv` / `libVLC` / `QtMultimedia` backends, custom subtitles, 6 languages |
 
 <details>
 <summary><b>📊 ADHinfo (v5.2)</b> — Real-time hardware monitor & overlay</summary>
